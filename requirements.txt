@@ -1,0 +1,8 @@
+numpy
+Pillow
+opencv-python
+tqdm
+open3d
+GS/gaussian_splatting/submodules/diff-gaussian-rasterization
+GS/gaussian_splatting/submodules/simple-knn
+GS/gaussian_splatting/submodules/fused-ssim
