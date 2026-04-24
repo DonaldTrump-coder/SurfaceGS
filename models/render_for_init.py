@@ -8,7 +8,7 @@ import torch
 from Cameratools.Imgtools import downsample_for_intrinsic
 
 zfar = 1000
-znear = 0.1
+znear = 0.001
 device = "cuda"
 
 def render_for_init(pcd_file, cameras_file, images_file, downsmaple_factor):

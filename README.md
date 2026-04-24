@@ -7,3 +7,5 @@ pip install -r requirements.txt --no-build-isolation
 
 
 python render_from_3dgs.py
+python partition_for_scene.py
+python partition_training.py

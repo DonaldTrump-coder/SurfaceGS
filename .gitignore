@@ -9,3 +9,5 @@ screenshots
 *data/
 __pycache__/
 *outputs/
+*logs/
+*weights/

@@ -3,6 +3,10 @@ Pillow
 opencv-python
 tqdm
 open3d
+tensorboard
+einops
 GS/gaussian_splatting/submodules/diff-gaussian-rasterization
 GS/gaussian_splatting/submodules/simple-knn
 GS/gaussian_splatting/submodules/fused-ssim
+
+GS/surfel_gaussian/submodules/diff-surfel-rasterization
